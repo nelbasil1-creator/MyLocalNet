@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="52" viewBox="0 0 240 52" role="img" aria-label="MyLocalNet">
+  <circle cx="26" cy="26" r="22" fill="#1e4d2b"/>
+  <circle cx="26" cy="26" r="12" fill="#d2581f"/>
+  <circle cx="26" cy="26" r="5" fill="#fff"/>
+  <text x="58" y="33" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#143620">MyLocalNet</text>
+</svg>

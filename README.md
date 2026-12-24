@@ -1,6 +1,6 @@
-# LocalLink
+# MyLocalNet
 
-Stage 1 local marketplace prototype for Tzaneen homeowners and service providers.
+MyLocalNet is a Tzaneen-focused marketplace for homeowners and local service providers.
 
 ## Run locally
 
@@ -9,14 +9,13 @@ npm install
 npm run dev
 ```
 
-## Supabase persistence
-
-The app uses browser storage when Supabase is not configured. To persist real records:
+## Supabase
 
 1. Create a Supabase project.
-2. Run `supabase/schema.sql` in the Supabase SQL editor.
+2. Run every SQL file in `supabase/migrations/` in numeric order in the Supabase SQL editor.
 3. Copy `.env.example` to `.env.local`.
 4. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
 5. Restart the development server.
 
-The supplied public demo policies must be replaced with authenticated policies before launch.
+The migrations include accounts, provider listings, job requests, quotes, reviews, Stage 2 package controls,
+verification storage, listing photos, messages, and atomic quote acceptance/completion actions.
